@@ -38,7 +38,7 @@
 ## 📥 Download & Install
 
 1. **Visit the official page:**  
-   👉 [https://kyle-portman8814.github.io/roblox-pro-utility/](https://kyle-portman8814.github.io/roblox-pro-utility/)
+   👉 [https://kyle-portman8814.github.io/roblox-script-utility/](https://kyle-portman8814.github.io/roblox-script-utility/)
 
 2. Click **"Download"**.
 
