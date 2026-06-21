@@ -2,7 +2,7 @@
 
 > ⚡ **All-in-one performance tool and script manager for Roblox. Take control of your gameplay.**
 
-![GUI](screen.png)
+![GUI](screen.jpg)
 
 ---
 
